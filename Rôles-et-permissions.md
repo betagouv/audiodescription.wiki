@@ -73,6 +73,14 @@
 | Article : Modifier son propre contenu            | ✓               | ✓                   | ✓             |
 | Article : Rétablir les versions            | ✓               | ✓                   | ✓             |
 | Article : Voir les versions            | ✓               | ✓                   | ✓             |
+| Film : Créer un nouveau contenu            | ✓               | ✓                   | ✓             |
+| Film : Supprimer n'importe quel contenu            | ✓               | ✓                   |               |
+| Film : Supprimer son propre contenu            | ✓               | ✓                   | ✓             |
+| Film : Supprimer les versions            | ✓               | ✓                   | ✓             |
+| Film : Article : Modifier n'importe quel contenu            | ✓               | ✓                   | ✓             |
+| Film : Modifier son propre contenu            | ✓               | ✓                   | ✓             |
+| Film : Rétablir les versions            | ✓               | ✓                   | ✓             |
+| Film : Voir les versions            | ✓               | ✓                   | ✓             |
 | Page : Créer un nouveau contenu            | ✓               | ✓                   | ✓             |
 | Page : Supprimer n'importe quel contenu            | ✓               | ✓                   |               |
 | Page : Supprimer son propre contenu            | ✓               | ✓                   | ✓             |
