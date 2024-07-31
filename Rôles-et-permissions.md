@@ -7,7 +7,7 @@
 # Permissions
 | Permissions | Administrateur | Super contributeur | Contributeur |
 |-------------|----------------|--------------------|--------------|
-| **Taxonomy **           |                |                    |              |
+| TAXONOMY           |                |                    |              |
 | Acteurs : Créer des termes            | ✓               | ✓                  | ✓             |
 | Acteur : Supprimer les versions du terme            | ✓               |                    | ✓             |
 | Acteur : Supprimer des termes           | ✓               |                    | ✓             |
