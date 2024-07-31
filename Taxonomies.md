@@ -12,6 +12,17 @@
 * Les utilisateurs “Contributeur” ou “Super contributeur” peuvent ajouter et modifier des acteurs.
 * Seuls les utilisateurs “Super contributeur” peuvent supprimer des acteurs.
 
+# Genre
+
+* Créer une taxonomie “Genre” avec le nom machine `genre`.
+* Ajouter les champs nécessaires
+
+| **Champ** | **Nom machine** | **Type** | **Nombre** | **Obligatoire** |
+|---|---|---|---|---|
+| Nom | name | _(par défaut)_ | 1 | Oui |
+
+* Seuls les utilisateurs “Super contributeur” peuvent ajouter, modifier et supprimer des genres.
+
 # Public
 Cette taxonomie est utilisée pour catégoriser les films selon le public associé.
 
