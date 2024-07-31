@@ -67,3 +67,11 @@
 | Article : Modifier son propre contenu            | ✓               | ✓                   | ✓             |
 | Article : Rétablir les versions            | ✓               | ✓                   | ✓             |
 | Article : Voir les versions            | ✓               | ✓                   | ✓             |
+| Page : Créer un nouveau contenu            | ✓               | ✓                   | ✓             |
+| Page : Supprimer n'importe quel contenu            | ✓               | ✓                   |               |
+| Page : Supprimer son propre contenu            | ✓               | ✓                   | ✓             |
+| Page : Supprimer les versions            | ✓               | ✓                   | ✓             |
+| Page : Article : Modifier n'importe quel contenu            | ✓               | ✓                   | ✓             |
+| Page : Modifier son propre contenu            | ✓               | ✓                   | ✓             |
+| Page : Rétablir les versions            | ✓               | ✓                   | ✓             |
+| Page : Voir les versions            | ✓               | ✓                   | ✓             |
