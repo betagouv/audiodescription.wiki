@@ -24,6 +24,8 @@
 | Image : Voir n'importe quelle version de média           | ✓               | ✓                   | ✓             |
 | Image : Supprimer les versions de média           | ✓               | ✓                   | ✓             |
 | Image : Rétablir les versions de média           | ✓               | ✓                   | ✓             |
+| PARAGRAPHE           |                |                    |              |
+| Visualiser les paragraphes non publiés            | ✓               | ✓                   | ✓             |
 | TAXONOMIE           |                |                    |              |
 | Accéder à la vue d'ensemble du vocabulaire de taxonomie            | ✓               | ✓                   | ✓             |
 | Acteur : Créer des termes            | ✓               | ✓                  | ✓             |
@@ -56,3 +58,12 @@
 | Réalisateur : Modifier des termes            | ✓               | ✓                   | ✓             |
 | Réalisateur : Rétablir les versions du terme           | ✓               | ✓                   | ✓             |
 | Réalisateur : Voir les versions du terme           | ✓               | ✓                   | ✓             |
+| TYPES DE CONTENUS           |                |                    |              |
+| Article : Créer un nouveau contenu            | ✓               | ✓                   | ✓             |
+| Article : Supprimer n'importe quel contenu            | ✓               | ✓                   |               |
+| Article : Supprimer son propre contenu            | ✓               | ✓                   | ✓             |
+| Article : Supprimer les versions            | ✓               | ✓                   | ✓             |
+| Article : Article : Modifier n'importe quel contenu            | ✓               | ✓                   | ✓             |
+| Article : Modifier son propre contenu            | ✓               | ✓                   | ✓             |
+| Article : Rétablir les versions            | ✓               | ✓                   | ✓             |
+| Article : Voir les versions            | ✓               | ✓                   | ✓             |
