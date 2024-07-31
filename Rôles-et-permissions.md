@@ -7,7 +7,16 @@
 # Permissions
 | Permissions | Administrateur | Super contributeur | Contributeur |
 |-------------|----------------|--------------------|--------------|
-| TAXONOMY           |                |                    |              |
+| MÉDIA           |                |                    |              |
+| Image : Créer un nouveau média            | ✓               | ✓                  | ✓             |
+| Image : Supprimer n'importe quel média            | ✓               | ✓                   |              |
+| Image : Supprimer ses propres médias           | ✓               | ✓                   |              |
+| Image : Modifier n'importe quel média            | ✓               | ✓                   | ✓             |
+| Image : Modifier ses propres médias           | ✓               | ✓                   | ✓             |
+| Image : Voir n'importe quelle version de média           | ✓               | ✓                   | ✓             |
+| Image : Supprimer les versions de média           | ✓               | ✓                   | ✓             |
+| Image : Rétablir les versions de média           | ✓               | ✓                   | ✓             |
+| TAXONOMIE           |                |                    |              |
 | Accéder à la vue d'ensemble du vocabulaire de taxonomie            | ✓               | ✓                   | ✓             |
 | Acteur : Créer des termes            | ✓               | ✓                  | ✓             |
 | Acteur : Supprimer les versions du terme            | ✓               | ✓                   |              |
