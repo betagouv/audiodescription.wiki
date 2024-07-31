@@ -4,10 +4,23 @@
 * Ajouter les champs nécessaires
 
 | **Champ** | **Nom machine** | **Type** | **Nombre** | **Obligatoire** |
-|:---:|---|---|---|---|
+|---|---|---|---|---|
 | Nom | name | _(par défaut)_ | 1 | Oui |
 | Prénom | field_taxo_firstname | Texte court | 1 | Oui |
 
 
 * Les utilisateurs “Contributeur” ou “Super contributeur” peuvent ajouter et modifier des acteurs.
 * Seuls les utilisateurs “Super contributeur” peuvent supprimer des acteurs.
+
+# Public
+Cette taxonomie est utilisée pour catégoriser les films selon le public associé.
+
+* Créer une taxonomie “Public” avec le nom machine `public`.
+* Ajouter les champs nécessaires
+
+| **Champ** | **Nom machine** | **Type** | **Nombre** | **Obligatoire** |
+|---|---|---|---|---|
+| Nom | name | _(par défaut)_ | 1 | Oui |
+| Code | field_taxo_code | Texte court | 1 | Oui |
+
+* Seuls les utilisateurs “Super contributeur” peuvent ajouter, modifier et supprimer des publics.
