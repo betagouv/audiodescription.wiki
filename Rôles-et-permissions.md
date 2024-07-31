@@ -8,10 +8,22 @@
 | Permissions | Administrateur | Super contributeur | Contributeur |
 |-------------|----------------|--------------------|--------------|
 | TAXONOMY           |                |                    |              |
-| Acteurs : Créer des termes            | ✓               | ✓                  | ✓             |
+| Accéder à la vue d'ensemble du vocabulaire de taxonomie            | ✓               | ✓                   | ✓             |
+| Acteur : Créer des termes            | ✓               | ✓                  | ✓             |
 | Acteur : Supprimer les versions du terme            | ✓               |                    | ✓             |
 | Acteur : Supprimer des termes           | ✓               |                    | ✓             |
 | Acteur : Modifier des termes            | ✓               | ✓                   | ✓             |
 | Acteur : Rétablir les versions du terme           | ✓               | ✓                   | ✓             |
 | Acteur : Voir les versions du terme           | ✓               | ✓                   | ✓             |
-| Accéder à la vue d'ensemble du vocabulaire de taxonomie            | ✓               | ✓                   | ✓             |
+| Genre : Créer des termes            | ✓               | ✓                  |              |
+| Genre : Supprimer les versions du terme            | ✓               | ✓                   |              |
+| Genre : Supprimer des termes           | ✓               | ✓                   |              |
+| Genre : Modifier des termes            | ✓               | ✓                   |              |
+| Genre : Rétablir les versions du terme           | ✓               | ✓                   |              |
+| Genre : Voir les versions du terme           | ✓               | ✓                   |              |
+| Public : Créer des termes            | ✓               | ✓                  |              |
+| Public : Supprimer les versions du terme            | ✓               | ✓                   |              |
+| Public : Supprimer des termes           | ✓               | ✓                   |              |
+| Public : Modifier des termes            | ✓               | ✓                   |              |
+| Public : Rétablir les versions du terme           | ✓               | ✓                   |              |
+| Public : Voir les versions du terme           | ✓               | ✓                   |              |
