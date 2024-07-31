@@ -8,6 +8,14 @@
 | Permissions | Administrateur | Super contributeur | Contributeur |
 |-------------|----------------|--------------------|--------------|
 | MÉDIA           |                |                    |              |
+| Document : Créer un nouveau média            | ✓               | ✓                  | ✓             |
+| Document : Supprimer n'importe quel média            | ✓               | ✓                   |              |
+| Document : Supprimer ses propres médias           | ✓               | ✓                   | ✓             |
+| Document : Modifier n'importe quel média            | ✓               | ✓                   | ✓             |
+| Document : Modifier ses propres médias           | ✓               | ✓                   | ✓             |
+| Document : Voir n'importe quelle version de média           | ✓               | ✓                   | ✓             |
+| Document : Supprimer les versions de média           | ✓               | ✓                   | ✓             |
+| Document : Rétablir les versions de média           | ✓               | ✓                   | ✓             |
 | Image : Créer un nouveau média            | ✓               | ✓                  | ✓             |
 | Image : Supprimer n'importe quel média            | ✓               | ✓                   |              |
 | Image : Supprimer ses propres médias           | ✓               | ✓                   | ✓             |
