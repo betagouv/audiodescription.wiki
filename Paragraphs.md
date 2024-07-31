@@ -31,5 +31,5 @@
 | Titre du paragraphe | field_pg_title | Texte court | 1 | Oui |
 | Texte | field_pg_text | Texte long formatté | 1 | Non |
 | Image | field_pg_image | Média Image | 1 | Non |
-| CTA | field_pg_cta | Paragraphe | 1 | Non |
+| Appel à l'action | field_pg_cta | Paragraphe | 1 | Non |
 
