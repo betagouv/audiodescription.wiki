@@ -21,6 +21,12 @@
 | Genre : Modifier des termes            | ✓               | ✓                   |              |
 | Genre : Rétablir les versions du terme           | ✓               | ✓                   |              |
 | Genre : Voir les versions du terme           | ✓               | ✓                   |              |
+| Nationalité : Créer des termes            | ✓               | ✓                  |              |
+| Nationalité : Supprimer les versions du terme            | ✓               | ✓                   |              |
+| Nationalité : Supprimer des termes           | ✓               | ✓                   |              |
+| Nationalité : Modifier des termes            | ✓               | ✓                   |              |
+| Nationalité : Rétablir les versions du terme           | ✓               | ✓                   |              |
+| Nationalité : Voir les versions du terme           | ✓               | ✓                   |              |
 | Public : Créer des termes            | ✓               | ✓                  |              |
 | Public : Supprimer les versions du terme            | ✓               | ✓                   |              |
 | Public : Supprimer des termes           | ✓               | ✓                   |              |
