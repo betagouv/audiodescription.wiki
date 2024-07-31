@@ -10,7 +10,7 @@
 | MÉDIA           |                |                    |              |
 | Image : Créer un nouveau média            | ✓               | ✓                  | ✓             |
 | Image : Supprimer n'importe quel média            | ✓               | ✓                   |              |
-| Image : Supprimer ses propres médias           | ✓               | ✓                   |              |
+| Image : Supprimer ses propres médias           | ✓               | ✓                   | ✓             |
 | Image : Modifier n'importe quel média            | ✓               | ✓                   | ✓             |
 | Image : Modifier ses propres médias           | ✓               | ✓                   | ✓             |
 | Image : Voir n'importe quelle version de média           | ✓               | ✓                   | ✓             |
