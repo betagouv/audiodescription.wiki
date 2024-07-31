@@ -27,3 +27,9 @@
 | Public : Modifier des termes            | ✓               | ✓                   |              |
 | Public : Rétablir les versions du terme           | ✓               | ✓                   |              |
 | Public : Voir les versions du terme           | ✓               | ✓                   |              |
+| Réalisateur : Créer des termes            | ✓               | ✓                  | ✓             |
+| Réalisateur : Supprimer les versions du terme            | ✓               | ✓                   |              |
+| Réalisateur : Supprimer des termes           | ✓               | ✓                   |              |
+| Réalisateur : Modifier des termes            | ✓               | ✓                   | ✓             |
+| Réalisateur : Rétablir les versions du terme           | ✓               | ✓                   | ✓             |
+| Réalisateur : Voir les versions du terme           | ✓               | ✓                   | ✓             |
