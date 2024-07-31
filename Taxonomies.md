@@ -23,6 +23,17 @@
 
 * Seuls les utilisateurs “Super contributeur” peuvent ajouter, modifier et supprimer des genres.
 
+# Nationalité
+
+* Créer une taxonomie “Nationalité” avec le nom machine `nationality`.
+* Ajouter les champs nécessaires
+
+| **Champ** | **Nom machine** | **Type** | **Nombre** | **Obligatoire** |
+|---|---|---|---|---|
+| Nom | name | _(par défaut)_ | 1 | Oui |
+
+* Seuls les utilisateurs “Super contributeur” peuvent ajouter, modifier et supprimer des nationalités.
+
 # Public
 Cette taxonomie est utilisée pour catégoriser les films selon le public associé.
 
