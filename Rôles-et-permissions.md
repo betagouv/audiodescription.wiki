@@ -34,6 +34,12 @@
 | Acteur : Modifier des termes            | ✓               | ✓                   | ✓             |
 | Acteur : Rétablir les versions du terme           | ✓               | ✓                   | ✓             |
 | Acteur : Voir les versions du terme           | ✓               | ✓                   | ✓             |
+| Collection : Créer des termes            | ✓               | ✓                  | ✓             |
+| Collection : Supprimer les versions du terme            | ✓               | ✓                   | ✓             |
+| Collection : Supprimer des termes           | ✓               | ✓                   | ✓             |
+| Collection : Modifier des termes            | ✓               | ✓                   | ✓             |
+| Collection : Rétablir les versions du terme           | ✓               | ✓                   | ✓             |
+| Collection : Voir les versions du terme           | ✓               | ✓                   | ✓             |
 | Genre : Créer des termes            | ✓               | ✓                  |              |
 | Genre : Supprimer les versions du terme            | ✓               | ✓                   |              |
 | Genre : Supprimer des termes           | ✓               | ✓                   |              |
