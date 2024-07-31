@@ -12,6 +12,21 @@
 * Les utilisateurs “Contributeur” ou “Super contributeur” peuvent ajouter et modifier des acteurs.
 * Seuls les utilisateurs “Super contributeur” peuvent supprimer des acteurs.
 
+# Collection
+
+* Créer une taxonomie “Collection” avec le nom machine `collection`.
+* Ajouter les champs nécessaires
+
+| **Champ** | **Nom machine** | **Type** | **Nombre** | **Obligatoire** |
+|---|---|---|---|---|
+| Nom | name | _(par défaut)_ | 1 | Oui |
+| Description | description | _(par défaut)_ | 1 | Non |
+| Films | field_taxo_movies | Référence à une entité : Films | illimité | Oui |
+
+
+* Les utilisateurs “Contributeur” ou “Super contributeur” peuvent ajouter, modifier et supprimer des collections.
+
+
 # Genre
 
 * Créer une taxonomie “Genre” avec le nom machine `genre`.
