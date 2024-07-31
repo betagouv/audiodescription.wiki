@@ -11,5 +11,5 @@
 
 * L’URL d’un film doit respecter automatiquement le pattern : `/article/[titre]`
 * Les utilisateurs “Contributeur” ou “Super contributeur” peuvent ajouter et modifier des articles.
-* Seuls les “Super contributeurs” peuvent supprimer des articles.
+* Seuls les “Super contributeurs” peuvent supprimer les articles de tous les utilisateurs.
 * Les "Contributeurs" peuvent modifier uniquement leurs articles.
