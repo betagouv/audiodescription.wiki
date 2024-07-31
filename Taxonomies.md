@@ -4,7 +4,7 @@
 * Ajouter les champs nécessaires
 
 | **Champ** | **Nom machine** | **Type** | **Nombre** | **Obligatoire** |
-|:---:|---:|---|---|---|
+|:---:|---|---|---|---|
 | Nom | name | _(par défaut)_ | 1 | Oui |
 | Prénom | field_taxo_firstname | Texte court | 1 | Oui |
 
