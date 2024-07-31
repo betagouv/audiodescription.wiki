@@ -5,6 +5,3 @@ La plateforme consiste en un **catalogue de films audiodécrits** lisibles direc
 Le catalogue est doublé d’un **centre de ressources informatives sur l’audiodescription** qui ouvrent d’ailleurs sur les autres champs d’intervention de cette technique au-delà du cinéma, comme par exemple le spectacle vivant.
 
 **Plus d'informations sur le projet :** [https://beta.gouv.fr/startups/audiodescription.html](https://beta.gouv.fr/startups/audiodescription.html)
-
-## Table des matières 
- - [Documentation technique](https://github.com/betagouv/audiodescription/wiki/Documentation-technique)
